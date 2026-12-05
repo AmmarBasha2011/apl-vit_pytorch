@@ -1,0 +1,20 @@
+{
+  "name": "vit_pytorch",
+  "package": "vit-pytorch",
+  "version": "1.0.0",
+  "title": "مكتبة vit_pytorch — مكتبة vit_pytorch للغة APL للغة APL",
+  "description": "مكتبة vit_pytorch للغة APL. كلمات عربية للغة APL تلف حزمة vit_pytorch.",
+  "entry": "vit_pytorch_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "vit-pytorch"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "vit_pytorch"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-vit_pytorch"
+}
